@@ -67,70 +67,72 @@ body {
   overflow-x: hidden;
 }
 
-.font-display {
-  font-family: var(--font-plus-jakarta), "Plus Jakarta Sans", var(--font-inter), sans-serif;
-}
+@layer components {
+  .font-display {
+    font-family: var(--font-plus-jakarta), "Plus Jakarta Sans", var(--font-inter), sans-serif;
+  }
 
-.gold-gradient-bg {
-  background: linear-gradient(135deg, #f8e8c6 0%, #dfb76c 55%, #b38838 100%);
-}
+  .gold-gradient-bg {
+    background: linear-gradient(135deg, #f8e8c6 0%, #dfb76c 55%, #b38838 100%);
+  }
 
-.gold-icon-gradient {
-  background: linear-gradient(135deg, #f8e7c4 0%, #dfb76c 50%, #a87e2c 100%);
-}
+  .gold-icon-gradient {
+    background: linear-gradient(135deg, #f8e7c4 0%, #dfb76c 50%, #a87e2c 100%);
+  }
 
-.luxury-card {
-  background: linear-gradient(155deg, #0f1626 0%, #070b13 100%);
-  border: 1px solid rgba(26, 35, 54, 0.9);
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
-}
+  .luxury-card {
+    background: linear-gradient(155deg, #0f1626 0%, #070b13 100%);
+    border: 1px solid rgba(26, 35, 54, 0.9);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+  }
 
-.luxury-card-gold {
-  background: linear-gradient(155deg, #0f1626 0%, #070b13 100%);
-  border: 1.2px solid rgba(223, 183, 108, 0.35);
-  box-shadow: 0 4px 20px rgba(223, 183, 108, 0.08), 0 8px 24px rgba(0, 0, 0, 0.45);
-}
+  .luxury-card-gold {
+    background: linear-gradient(155deg, #0f1626 0%, #070b13 100%);
+    border: 1.2px solid rgba(223, 183, 108, 0.35);
+    box-shadow: 0 4px 20px rgba(223, 183, 108, 0.08), 0 8px 24px rgba(0, 0, 0, 0.45);
+  }
 
-.luxury-hero {
-  background: linear-gradient(135deg, #162034 0%, #0e1424 55%, #060910 100%);
-  border: 1.2px solid rgba(223, 183, 108, 0.35);
-  box-shadow: 0 6px 24px rgba(223, 183, 108, 0.08), 0 6px 20px rgba(0, 0, 0, 0.38);
-}
+  .luxury-hero {
+    background: linear-gradient(135deg, #162034 0%, #0e1424 55%, #060910 100%);
+    border: 1.2px solid rgba(223, 183, 108, 0.35);
+    box-shadow: 0 6px 24px rgba(223, 183, 108, 0.08), 0 6px 20px rgba(0, 0, 0, 0.38);
+  }
 
-.luxury-wallet-hero {
-  background: linear-gradient(135deg, #1a2438 0%, #0e1422 55%, #06090f 100%);
-  border: 1.2px solid rgba(223, 183, 108, 0.4);
-  box-shadow: 0 6px 24px rgba(223, 183, 108, 0.1);
-}
+  .luxury-wallet-hero {
+    background: linear-gradient(135deg, #1a2438 0%, #0e1422 55%, #06090f 100%);
+    border: 1.2px solid rgba(223, 183, 108, 0.4);
+    box-shadow: 0 6px 24px rgba(223, 183, 108, 0.1);
+  }
 
-.luxury-input {
-  width: 100%;
-  background-color: var(--bg-surface);
-  color: var(--text-primary);
-  border: 1px solid #1e283c;
-  border-radius: 14px;
-  padding: 13px 16px;
-  font-size: 14px;
-  outline: none;
-  transition: border-color 0.18s ease, box-shadow 0.18s ease;
-}
+  .luxury-input {
+    width: 100%;
+    background-color: var(--bg-surface);
+    color: var(--text-primary);
+    border: 1px solid #1e283c;
+    border-radius: 14px;
+    padding: 13px 16px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.18s ease, box-shadow 0.18s ease;
+  }
 
-.luxury-input::placeholder {
-  color: var(--text-muted);
-}
+  .luxury-input::placeholder {
+    color: var(--text-muted);
+  }
 
-.luxury-input:focus {
-  border-color: var(--gold);
-  box-shadow: 0 0 0 1px rgba(223, 183, 108, 0.35);
-}
+  .luxury-input:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 1px rgba(223, 183, 108, 0.35);
+  }
 
-.luxury-input-error {
-  border-color: var(--accent-red);
-}
+  .luxury-input-error {
+    border-color: var(--accent-red);
+  }
 
-.luxury-input-error:focus {
-  border-color: var(--accent-red);
-  box-shadow: 0 0 0 1px rgba(239, 68, 68, 0.35);
+  .luxury-input-error:focus {
+    border-color: var(--accent-red);
+    box-shadow: 0 0 0 1px rgba(239, 68, 68, 0.35);
+  }
 }
 
 /* Scrollbar styling */
