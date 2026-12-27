@@ -4,9 +4,18 @@ import { AppConstants } from '@/lib/constants';
 import LegalLayout, { LegalSection } from '@/components/LegalLayout';
 
 export const metadata: Metadata = {
-  title: 'Terms & Conditions – KhelaHost',
+  title: 'Terms & Conditions',
   description:
-    'Terms and Conditions governing tournament hosting, participation, and prize claims on KhelaHost.',
+    'Terms and Conditions governing tournament hosting, virtual Khela Coins, fair play, and 3-hour winner prize claims on KhelaHost.',
+  alternates: {
+    canonical: '/terms-and-conditions',
+  },
+  openGraph: {
+    title: 'Terms & Conditions | KhelaHost',
+    description:
+      'Terms and Conditions governing tournament hosting, participation, and prize claims on KhelaHost.',
+    url: '/terms-and-conditions',
+  },
 };
 
 const TOC = [

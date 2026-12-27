@@ -4,9 +4,18 @@ import { AppConstants } from '@/lib/constants';
 import LegalLayout, { LegalSection } from '@/components/LegalLayout';
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy – KhelaHost',
+  title: 'Privacy Policy',
   description:
-    'Privacy Policy for KhelaHost mobile and web esports tournament hosting platform.',
+    'Privacy Policy for KhelaHost mobile and web esports tournament hosting platform, covering accounts, virtual coins, ads, and winner proof uploads.',
+  alternates: {
+    canonical: '/privacy-policy',
+  },
+  openGraph: {
+    title: 'Privacy Policy | KhelaHost',
+    description:
+      'Privacy Policy for KhelaHost mobile and web esports tournament hosting platform.',
+    url: '/privacy-policy',
+  },
 };
 
 const TOC = [

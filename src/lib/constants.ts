@@ -15,6 +15,9 @@ export const AppConstants = {
   playerCounts: [16, 32, 50, 100] as const,
 
   // Official URLs
+  siteUrl: (
+    process.env.NEXT_PUBLIC_SITE_URL || 'https://khelahost.netlify.app'
+  ).replace(/\/+$/, ''),
   websiteUrl: 'https://khelahost.netlify.app/',
   privacyPolicyUrl: 'https://khelahost.netlify.app/privacy-policy.html',
   termsUrl: 'https://khelahost.netlify.app/terms-and-conditions.html',
